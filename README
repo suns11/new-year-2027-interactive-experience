@@ -1,0 +1,48 @@
+# ✨ New Year 2027 — Interactive 3D Experience
+
+An immersive 3D New Year greeting website featuring animated galaxies, a journey through twelve months, personalized messages, and interactive visual scenes.
+
+🌐 **Live Demo:** https://delightful-nasturtium-2b91d3.netlify.app/
+
+## Features
+
+- 🌍 Interactive Earth-to-Bangladesh visual journey
+- ✉️ Animated personalized greeting letter
+- 🪐 Twelve unique 3D monthly worlds
+- 🚀 365-day interactive journey
+- 🎵 Background music and sound controls
+- 🎆 Greeting card, sharing, and video features
+- 📱 Mobile-friendly navigation and controls
+- ⛶ Fullscreen experience
+
+## Built With
+
+- HTML5
+- CSS3
+- JavaScript
+- Three.js
+- GSAP
+
+## Run Locally
+
+1. Download or clone this repository.
+2. Keep `index.html` and `textures.js` in the same folder.
+3. Open `index.html` in a modern browser.
+
+An internet connection is required for external libraries, fonts, and textures.
+
+## Browser Requirements
+
+- Modern Chrome, Edge, or Firefox
+- WebGL support enabled
+- Internet connection
+
+## Author
+
+**SHAMS**
+
+GitHub: https://github.com/suns11
+
+---
+
+*Created as a creative New Year 2027 interactive web experience.*
